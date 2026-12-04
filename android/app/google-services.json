@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "111863922564",
+    "project_id": "buildsphere-crm",
+    "storage_bucket": "buildsphere-crm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111863922564:android:fdceaa73339e16fbb667d1",
+        "android_client_info": {
+          "package_name": "com.example.buildsphere_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "111863922564-9c6tgc8qt2esetse9tieer7e0gn1pefg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVp268JGnYqqcahSViUgqULkKvndr5-DQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "111863922564-9c6tgc8qt2esetse9tieer7e0gn1pefg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
