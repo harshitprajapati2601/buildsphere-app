@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../core/auth/session.dart';
+import '../../core/config/app_config.dart';
+import '../../core/widgets/ambient_background.dart';
 
 /// Temporary role picker for testing navigation. Real login comes in Phase 6.
 class LoginPage extends StatelessWidget {
@@ -10,7 +13,8 @@ class LoginPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final session = SessionScope.of(context);
     return Scaffold(
-      body: Center(
+      body: AmbientBackground(
+       child: Center(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(24),
           child: ConstrainedBox(
@@ -34,10 +38,16 @@ class LoginPage extends StatelessWidget {
                   ),
                   const SizedBox(height: 12),
                 ],
+                if (AppConfig.isDev)
+                  TextButton(
+                    onPressed: () => context.push('/style-guide'),
+                    child: const Text('Open style guide'),
+                  ),
               ],
             ),
           ),
         ),
+      ),
       ),
     );
   }
